@@ -1,0 +1,5 @@
+{
+  "name": "Station Technical Data Manager",
+  "description": "An application to view and manage detailed technical specifications for water pumping stations. Users can browse a list of stations and view a comprehensive data sheet for each.",
+  "requestFramePermissions": []
+}
